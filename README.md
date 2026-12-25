@@ -1,5 +1,7 @@
 # Breadth-Gated Relative Strength — Solana 1H Bar Paper Sprint (Dec 25 Wave 2)
 
+[![make.fun competition](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-e74995a9.svg)](https://make.fun/c/u-bryanphan-solana-1h-bar-paper-e74995a9)
+
 Entry for the make.fun competition
 [Solana 1H Bar Paper Sprint (Dec 25 Wave 2)](https://make.fun/c/u-bryanphan-solana-1h-bar-paper-e74995a9):
 a deterministic, long-only paper-trading bot on the `solana-bars-1h` template
